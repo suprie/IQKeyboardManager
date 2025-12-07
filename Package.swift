@@ -14,6 +14,7 @@ let package = Package(
         )
     ],
     dependencies: [
+        .package(url: "https://github.com/hackiftekhar/IQKeyboardCore.git", from: "1.0.8"),
         .package(url: "https://github.com/hackiftekhar/IQKeyboardNotification.git", from: "1.0.5"),
         .package(url: "https://github.com/hackiftekhar/IQTextInputViewNotification.git", from: "1.0.8"),
         .package(url: "https://github.com/hackiftekhar/IQKeyboardToolbarManager.git", from: "1.1.3"),
@@ -23,6 +24,7 @@ let package = Package(
     targets: [
         .target(name: "IQKeyboardManagerSwift",
                 dependencies: [
+                    "IQKeyboardCore",
                     "IQKeyboardNotification",
                     "IQTextInputViewNotification",
                     "IQKeyboardToolbarManager",
